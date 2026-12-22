@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "@fastify/multipart": "^10.1.10",
-    "@fastify/static": "^10.1.5",
+    "@fastify/static": "^11.0.0",
     "ajv": "^8.20.0",
     "chai": "^6.3.0",
     "cheerio": "^1.2.0",
