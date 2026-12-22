@@ -28,7 +28,7 @@
     "ajv": "^8.20.0",
     "chai": "^6.3.0",
     "cheerio": "^1.2.0",
-    "cm6-graphql": "^0.2.2",
+    "cm6-graphql": "^1.0.0",
     "crypto-js": "^4.2.0",
     "fastify": "^5.12.10",
     "graphql": "^17.1.0",
