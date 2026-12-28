@@ -48,7 +48,7 @@
     "@codemirror/lint": "^6.9.8",
     "@codemirror/search": "^6.7.3",
     "@codemirror/state": "^6.7.6",
-    "@codemirror/view": "^6.44.3",
+    "@codemirror/view": "^6.44.5",
     "@fontsource/dm-sans": "^5.3.1",
     "@fontsource/jetbrains-mono": "^5.3.1",
     "@lezer/highlight": "^1.2.5",
@@ -70,15 +70,15 @@
     "esbuild": "^0.28.2",
     "graphql-language-service": "^5.7.0",
     "jsdom": "^31.3.0",
-    "lucide-react": "^1.94.0",
+    "lucide-react": "^1.96.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-resizable-panels": "^4.27.5",
+    "react-resizable-panels": "^4.28.1",
     "tailwindcss": "^4.3.3",
     "tsx": "^4.23.16",
     "typescript": "^7.1.2",
-    "vite": "^8.4.4",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2",
-    "zustand": "^5.1.0"
+    "zustand": "^5.1.1"
   }
 }
